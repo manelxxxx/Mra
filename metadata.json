@@ -1,0 +1,6 @@
+{
+  "name": "VisioLocale — Détection Faciale Locale",
+  "description": "Mini-site de détection faciale en temps réel dans le navigateur, sans stockage ni envoi de données.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
